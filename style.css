@@ -9,6 +9,18 @@ body {
 h1{
     color: #4a47a3;
 }
-li{
-    margin-bottom: 8px;
+li {
+  margin-bottom: 8px;
+}
+.skills{
+    display: flex;
+    gap: 16px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    flex: 1;
+    text-align: center;
 }
